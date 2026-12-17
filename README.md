@@ -1,4 +1,4 @@
-<h3 align="center">sixthieves / river collec ++ they/them</h3>
+<h3 align="center">isaac</h3>
 
 - dx. **osdd .. adhd**
 
